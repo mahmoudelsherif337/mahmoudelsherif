@@ -204,21 +204,21 @@ dialog::backdrop{background:#000b}
     <div>
       <div class="tag">Payments · Team and structure</div>
       <h3>Rebuilding the Payments team around clear roles</h3>
-      <p>When I joined Payments in mid-2026, most of the team were new to the bank, only two people knew every task, and follow-ups competed with the daily payment rush.</p>
+      <p>When I joined Payments in mid-2026, the team was growing and most members were new to the bank. The focus was clear roles, full coverage of every task, and time for follow-up alongside daily processing.</p>
       <ul>
         <li>Hired 7 people, including 2 Assistant Managers.</li>
         <li>Split the unit into two teams: one processes payments, the other handles control, reconciliation and inquiries.</li>
         <li>Agreed payment cut-off times with the business; set maker and checker finish times per processing task.</li>
-        <li>Set up a checklist with a named maker, checker and backup for every task.</li>
+        <li>Built role coverage, with a named maker, checker and backup for every task.</li>
       </ul>
     </div>
     <div class="org">
       <div class="top">Payments Operations Manager</div>
       <div class="teams">
         <div class="team"><h4>Processing &amp; Execution</h4><div class="who">Assistant Manager + 5</div>
-          <ul><li>SWIFT, ACH, RTGS, E-Finance, Fawry</li><li>Checking EDMS, OBPAY and Camunda requests</li><li>Bulk uploads and payment releases</li><li>Keeps SLAs and cut-offs</li></ul></div>
+          <ul><li>SWIFT, ACH, RTGS, E-Finance, Fawry</li><li>Checking branch and digital channel requests</li><li>Bulk uploads and payment releases</li><li>Keeps service levels (SLAs) and cut-off times</li></ul></div>
         <div class="team"><h4>Control, Reconciliation &amp; Investigations</h4><div class="who">Assistant Manager + 2</div>
-          <ul><li>Nostro monitoring and reconciliation</li><li>GL and internal account proofing</li><li>Investigations, MT199, returns</li><li>RM and branch inquiries</li></ul></div>
+          <ul><li>Nostro monitoring and reconciliation</li><li>GL and internal account proofing</li><li>Investigations, payment status messages (MT199) and returns</li><li>Relationship manager and branch inquiries</li></ul></div>
       </div>
       <div class="wall">No one checks or reconciles their own payment</div>
     </div>
@@ -249,7 +249,7 @@ dialog::backdrop{background:#000b}
     <div>
       <div class="tag">Email workflow · Microsoft Access + Outlook</div>
       <h3>Making sure every payment email has an owner</h3>
-      <p>The payment group receives around 400–500 emails a day, many of them payment requests. Emails were sometimes missed, so I built a workflow on top of Outlook that tracks each one from arrival to close.</p>
+      <p>The payment group receives around 400–500 emails a day, many of them payment requests. To improve response tracking and make sure no email is missed, I built a workflow on top of Outlook that tracks each one from arrival to close.</p>
       <ul>
         <li>Every email gets a reference, a named owner and a 60-minute reply deadline.</li>
         <li>Unanswered emails escalate automatically to the manager and supervisors.</li>
@@ -263,7 +263,7 @@ dialog::backdrop{background:#000b}
     <div>
       <div class="tag">Bulk upload control · Excel VBA</div>
       <h3>Controlled bulk uploads with three checks</h3>
-      <p>Bulk upload files used to be edited by hand, which led to a wrong-amount posting and audit comments. These tools now cover internal-transfer (Flexcube) and SWIFT outward (MT103 via RTGS) uploads.</p>
+      <p>I tightened controls on a manual upload process. The tools now cover internal transfers (core banking) and outward SWIFT customer payments (MT103 messages, sent via RTGS).</p>
       <ul>
         <li>The checker re-enters the request independently; the tool matches line by line.</li>
         <li>Built-in checks for balance, field formats and possible duplicate transfers.</li>
@@ -281,42 +281,33 @@ dialog::backdrop{background:#000b}
 
 <section class="band" id="controls"><div class="wrap">
   <div class="head"><h2>Controls</h2><p>Preventive and detective controls, evidenced every day</p></div>
-<article class="case" id="controls">
+<article class="case" id="control-programme">
     <div>
-      <div class="tag">Controls · Control Enhancement Program</div>
+      <div class="tag">Controls · Control enhancement programme</div>
       <h3>Daily controls in three layers</h3>
-      <p>We applied the Egypt Operations Control Enhancement Program in Payments and added payment controls for the issues we had seen before: duplicate payments, wrong beneficiaries and wrong upload amounts.</p>
+      <p>We applied a control enhancement programme in Payments and added payment controls designed around the main payment risks: duplicate payments, incorrect beneficiary details and incorrect amounts.</p>
       <ul>
-        <li>Every discrepancy is rectified, logged, reported per the severity matrix and escalated.</li>
-        <li>Each review is saved in the daily journal for QC and audit.</li>
-        <li>Recurring issues lead to a control fix, not only a correction.</li>
+        <li>Each control has a named owner and a set time in the day.</li>
+        <li>Every review is saved as evidence in a daily journal.</li>
+        <li>Recurring exceptions lead to a process or control improvement.</li>
       </ul>
-      <div class="res"><div><b>8+</b><span>new daily payment controls</span></div><div><b>1:00 PM + EOD</b><span>mismatch GLs zeroed</span></div></div>
+      <div class="res"><div><b>8+</b><span>new daily payment controls</span></div><div><b>Midday + end of day</b><span>mismatch GLs cleared to zero</span></div></div>
     </div>
     <div class="layers">
-      <div class="layer"><div class="when">Before posting</div><h4>Preventive</h4><ul><li>No paste in amount fields</li><li>Balance check and no force post on internal accounts</li><li>Approved OD limits</li><li>Checker re-keys critical fields</li><li>Duplicate-payment (PDE) check before release</li></ul></div>
-      <div class="layer"><div class="when">Same day</div><h4>Detective</h4><ul><li>Journal check intraday and EOD: reversals, back-dated, high-value</li><li>Mismatch GL zeroing</li><li>Manual SWIFT QC and NACK / ACK monitoring</li><li>RTGS rejections, FTR hold queue</li><li>Mailbox end-of-day completeness check</li></ul></div>
-      <div class="layer"><div class="when">Second working day</div><h4>Review</h4><ul><li>Daily control reports run by the unit</li><li>FX deals vs. processed transactions</li><li>Bulk upload postings review</li><li>Reversal process tested</li><li>Weekly QC by Governance &amp; Compliance</li></ul></div>
+      <div class="layer"><div class="when">Before posting</div><h4>Preventive</h4><ul><li>Amount fields can't be pasted into</li><li>Balance check, with no forced posting on internal accounts</li><li>Only approved overdraft limits used</li><li>Checker re-enters critical fields</li><li>Duplicate-payment check before release</li></ul></div>
+      <div class="layer"><div class="when">Same day</div><h4>Detective</h4><ul><li>Journal review during the day and at end of day: reversals, back-dated and high-value entries</li><li>Mismatch GLs cleared to zero</li><li>Quality check on manually created SWIFT messages, and monitoring of SWIFT delivery confirmations and rejections</li><li>Rejected outward payments and the incoming payment hold queue</li><li>End-of-day check that every email is handled</li></ul></div>
+      <div class="layer"><div class="when">Second working day</div><h4>Review</h4><ul><li>Daily control reports run by the unit</li><li>FX deals matched to processed transactions</li><li>Bulk upload postings reviewed</li><li>Reversal process tested</li></ul></div>
     </div>
   </article><article class="case" id="checklist">
     <div>
       <div class="tag">Controls · Task checklist &amp; access matrix</div>
       <h3>A named owner for every task and system</h3>
-      <p>One workbook lists every Payments task with a maker, checker and a backup for each, and gives each person a view of their own tasks. A separate matrix sets maker, checker or no access for each user on 15 systems, which makes segregation of duties easy to show to audit.</p>
-      <p class="note">Tables show the structure with sample roles.</p>
+      <p>One workbook lists every Payments task with a maker, a checker and a backup for each, and gives each person a view of their own tasks. A maker-checker access matrix across all team systems sets who can enter and who can approve, so segregation of duties is clear and easy to evidence.</p>
     </div>
-    <div style="display:grid;gap:18px">
-      <div class="scroll"><table>
-        <thead><tr><th>Task</th><th>Maker</th><th>Maker backup</th><th>Checker</th><th>Checker backup</th></tr></thead>
-        <tbody>
-          <tr><td>Incoming SWIFT (FLEXCUBE)</td><td>Officer A</td><td>Officer B</td><td>Senior Officer A</td><td>Officer D</td></tr>
-          <tr><td>ACH incoming queue (PAYHUB)</td><td>Officer B</td><td>Officer C</td><td>Officer D</td><td>Senior Officer A</td></tr>
-          <tr><td>Nostro reconciliation</td><td>Senior Officer B</td><td>Officer E</td><td>Assistant Manager B</td><td>Manager</td></tr>
-          <tr><td>Mismatch GL zeroing, 1:00 PM</td><td>Officer E</td><td>Senior Officer B</td><td>Assistant Manager B</td><td>Assistant Manager A</td></tr>
-          <tr><td>SWIFT NACK monitoring</td><td>Officer C</td><td>Officer A</td><td>Senior Officer A</td><td>Officer D</td></tr>
-        </tbody></table></div>
-      <div class="scroll"><table class="mx" id="mx"></table></div>
-      <p class="note" style="margin:0"><span class="m">M</span> maker · <span class="c">C</span> checker · <span class="x">–</span> no access. 6 of the 15 systems shown.</p>
+    <div style="display:grid;gap:14px">
+      <div class="flow" style="grid-template-columns:repeat(4,minmax(0,1fr));margin:0"><div><b>Task</b>Every daily, monthly and ad hoc task</div><div><b>Maker</b>Named owner</div><div><b>Checker</b>Independent review</div><div><b>Backups</b>For both maker and checker</div></div>
+      <div class="flow" style="grid-template-columns:repeat(3,minmax(0,1fr));margin:0"><div><b>Maker access</b>Can enter</div><div><b>Checker access</b>Can approve</div><div><b>No access</b>Outside the role</div></div>
+      <p class="note" style="margin:0">Each person's tasks and system access follow the same maker-checker split.</p>
     </div>
   </article>
 </div></section>
@@ -337,37 +328,35 @@ dialog::backdrop{background:#000b}
   </article><article class="case" id="gl">
     <div>
       <div class="tag">Cards · GL mapping</div>
-      <h3>Rebuilding the GL mapping for all card transactions</h3>
-      <p>A review of the cards GLs showed that many transaction types were mapped to the wrong GLs. For example, VISA POS transactions were routed to EBC GLs and EBC transactions to VISA GLs, and there were many similar cases across networks and transaction types.</p>
-      <p>With mixed sources in the same GLs, balances often ended the day against their nature, settlement needed manual intervention, and breaks were hard to trace.</p>
+      <h3>Redesigning the GL mapping for all card transactions</h3>
+      <p>I redesigned the card GL mapping so each network and transaction type posts to its own GL, and balances stay on the correct side.</p>
       <ul>
         <li>Reviewed the mapping of every card transaction type, across all networks.</li>
-        <li>Rebuilt the mapping so each network and transaction type posts to its own correct GL.</li>
-        <li>Created new GLs with the right payable and receivable mapping.</li>
-        <li>Each GL now reconciles to a single source, which makes daily reconciliation simpler.</li>
+        <li>Created new GLs with separate payable and receivable mapping.</li>
+        <li>Each GL now reconciles to a single source, which makes daily reconciliation and settlement simpler.</li>
       </ul>
     </div>
     <div class="gl">
-      <div class="glbox"><h4>Before</h4>
-        <p class="note" style="margin:0 0 10px">Many wrong mappings, for example:</p>
-        <div class="map"><span class="src">VISA POS</span><span class="arr bad">→</span><span class="dst">EBC GL</span></div>
-        <div class="map"><span class="src">EBC</span><span class="arr bad">→</span><span class="dst">VISA GL</span></div>
-        <div class="bad">Mixed sources, against-nature balances, manual settlement</div>
+      <div class="glbox"><h4>One network, one GL set</h4>
+        <div class="map"><span class="src">VISA</span><span class="arr ok">→</span><span class="dst">VISA GLs</span></div>
+        <div class="map"><span class="src">Mastercard</span><span class="arr ok">→</span><span class="dst">Mastercard GLs</span></div>
+        <div class="map"><span class="src">EBC</span><span class="arr ok">→</span><span class="dst">EBC GLs</span></div>
+        <div class="map"><span class="src">MEEZA</span><span class="arr ok">→</span><span class="dst">MEEZA GLs</span></div>
       </div>
-      <div class="glbox"><h4>After: full mapping rebuilt</h4>
+      <div class="glbox"><h4>One transaction type, one GL pair</h4>
         <div class="glrow h"><span>Each network, each type</span><span>Receivable GL</span><span>Payable GL</span></div>
         <div class="glrow"><span>Purchases / POS</span><span>Own GL</span><span>Own GL</span></div>
         <div class="glrow"><span>ATM cash</span><span>Own GL</span><span>Own GL</span></div>
         <div class="glrow"><span>Fees</span><span>Own GL</span><span>Own GL</span></div>
         <div class="glrow"><span>Chargebacks &amp; reversals</span><span>Own GL</span><span>Own GL</span></div>
-        <div class="note" style="margin-top:8px">Applied to VISA, MasterCard, EBC and MEEZA. Illustration only; no real GL numbers.</div>
+        <div class="note" style="margin-top:8px">Illustration of the mapping. No real GL numbers.</div>
       </div>
     </div>
   </article>
   <h3 style="margin:36px 0 16px">Other cards work</h3>
   <div class="grid3" style="margin-top:8px">
     <div class="tile"><div class="where">Mashreq Bank</div><h3>Cards reconciliation automation</h3><p>Wrote BRDs for each cards GL and internal account and worked with SmartStream on a redesigned cycle, aiming for fully automated matching.</p></div>
-    <div class="tile"><div class="where">Mashreq Bank</div><h3>CPM: capacity &amp; productivity</h3><p>Tracks SLA, TAT and productivity across Card Center functions and estimates the FTEs each function needs.</p></div>
+    <div class="tile"><div class="where">Mashreq Bank</div><h3>Capacity &amp; productivity management (CPM)</h3><p>Tracks service levels (SLA), turnaround time (TAT) and productivity across Card Center functions, and estimates the full-time staff (FTEs) each function needs.</p></div>
     <div class="tile"><div class="where">Mashreq Bank</div><h3>ATM reconciliation tool</h3><p>Automated the daily ATM reconciliation steps.</p></div>
     <div class="tile"><div class="where">Network International</div><h3>DFM cards &amp; VISA Base II tools</h3><p>Reconciliation tools for UAE clients, plus documentation of On-Us transaction flows.</p></div>
     <div class="tile"><div class="where">Banque Misr</div><h3>Issuer settlement</h3><p>VISA and MasterCard issuer settlement, daily GL monitoring and quarterly certifications.</p></div>
@@ -378,15 +367,15 @@ dialog::backdrop{background:#000b}
 <section class="band" id="experience"><div class="wrap">
   <div class="head"><h2>Experience</h2><p>Bachelor of International Business Administration, Sadat Academy, 2019</p></div>
   <div class="tl">
-    <div class="job"><div><div class="d">Jun 2026 – Present</div><div class="co">Mashreq Bank, Egypt</div></div><div><h3>Acting Cards &amp; Payment Unit Manager</h3><ul><li>Leading Payments Operations: rebuilt the team into two teams, applied the Control Enhancement Program and built workflow and upload tools.</li></ul></div></div>
-    <div class="job"><div><div class="d">Jan 2026 – Jun 2026</div><div class="co">Mashreq Bank, Egypt</div></div><div><h3>Cards &amp; Payment Settlement and Reconciliation Assistant Manager</h3><ul><li>Led a team of 7; remapped cards GLs; owned the reconciliation system and the CPM capacity model.</li></ul></div></div>
-    <div class="job"><div><div class="d">Sep 2024 – Dec 2025</div><div class="co">Network International, Egypt</div></div><div><h3>Reconciliation Senior Officer – UAE Team</h3><ul><li>ATM, cards, POS and On-Us reconciliation for UAE issuers; VISA Base II and chargeback GLs; quarterly RCSA.</li></ul></div></div>
+    <div class="job"><div><div class="d">Jun 2026 – Present</div><div class="co">Mashreq Bank, Egypt</div></div><div><h3>Acting Cards &amp; Payment Unit Manager</h3><ul><li>Leading Payments Operations: rebuilt the team into two teams, applied a control enhancement programme and built workflow and upload tools.</li></ul></div></div>
+    <div class="job"><div><div class="d">Jan 2026 – Jun 2026</div><div class="co">Mashreq Bank, Egypt</div></div><div><h3>Cards &amp; Payment Settlement and Reconciliation Assistant Manager</h3><ul><li>Led a team of 7; redesigned the cards GL mapping; owned the reconciliation system and the capacity and productivity model (CPM).</li></ul></div></div>
+    <div class="job"><div><div class="d">Sep 2024 – Dec 2025</div><div class="co">Network International, Egypt</div></div><div><h3>Reconciliation Senior Officer – UAE Team</h3><ul><li>ATM, cards, POS and On-Us reconciliation for UAE issuers; VISA Base II and chargeback GLs; quarterly risk and control self-assessment (RCSA).</li></ul></div></div>
     <div class="job"><div><div class="d">Oct 2023 – Sep 2024</div><div class="co">Mashreq Bank, Egypt</div></div><div><h3>Cards Settlement and Reconciliation Senior Officer</h3><ul><li>Supervised 3 across VISA, MasterCard, EBC, MEEZA; built the MasterCard settlement and ATM reconciliation tools.</li></ul></div></div>
     <div class="job"><div><div class="d">Mar 2022 – Oct 2023</div><div class="co">Banque Misr, Egypt</div></div><div><h3>Cards Settlement and Reconciliation Analyst</h3><ul><li>Issuer settlement, daily GL monitoring, quarterly certifications, E-Wallet reconciliation and core banking upgrade testing.</li></ul></div></div>
     <div class="job"><div><div class="d">Oct 2019 – Feb 2022</div><div class="co">Arab Bank, Egypt</div></div><div><h3>Customer Care Officer</h3><ul><li>100+ customer cases a day, fraud indicators, CRM testing and chatbot content.</li></ul></div></div>
   </div>
   <h3 style="margin:36px 0 14px">Expertise</h3>
-  <div class="chips"><span>Cards settlement (VISA, MasterCard, MEEZA)</span><span>Payments: SWIFT · ACH · RTGS</span><span>Card and GL reconciliation</span><span>Operational controls</span><span>Maker-checker &amp; segregation of duties</span><span>GL mapping</span><span>Excel VBA &amp; Access automation</span><span>Incident escalation &amp; RCSA</span><span>Capacity &amp; SLA analytics</span><span>Team building</span></div>
+  <div class="chips"><span>Cards settlement (VISA, MasterCard, MEEZA)</span><span>Payments: SWIFT · ACH · RTGS</span><span>Card and GL reconciliation</span><span>Operational controls</span><span>Maker-checker &amp; segregation of duties</span><span>GL mapping</span><span>Excel VBA &amp; Access automation</span><span>Risk and control self-assessment (RCSA)</span><span>Capacity &amp; service-level analytics</span><span>Team building</span></div>
   <h3 style="margin:30px 0 14px">Certifications</h3>
   <div class="chips"><span>Data Analytics – ESLSCA University</span><span>Data Analytics – ALX Africa, 2025</span><span>AI Augmented Professional Development – ALX Africa, 2024</span><span>AI Career Essentials – ALX Africa</span></div>
 </div></section>
@@ -411,12 +400,9 @@ document.getElementById('agetab').innerHTML='<tr><th>Month</th><th class="n">2�
 requestAnimationFrame(()=>setTimeout(()=>document.querySelectorAll('.grow').forEach(e=>e.style.width=e.dataset.w+'%'),80));
 document.addEventListener('mousemove',e=>{const t=e.target.closest('[data-tip]');if(t){tip.textContent=t.dataset.tip;tip.style.left=(e.clientX+12)+'px';tip.style.top=(e.clientY+12)+'px';tip.style.opacity=1}else tip.style.opacity=0});
 
-const sys=['FLEXCUBE','SWIFT Alliance','PAYHUB (ACH)','RTGS','EDMS','TLM'];
-const roles=[['Processing maker','M M M M – –'],['Processing checker','C C C C C –'],['Reconciliation team','– – – – – M'],['Assistant Manager','C C C C C C']];
-document.getElementById('mx').innerHTML='<tr><th>Role</th>'+sys.map(s=>`<th>${s}</th>`).join('')+'</tr>'+roles.map(r=>'<tr><td>'+r[0]+'</td>'+r[1].split(' ').map(v=>`<td class="${v==='M'?'m':v==='C'?'c':'x'}">${v}</td>`).join('')+'</tr>').join('');
 
 const G={
- 'g-mail':[['mail-eaab55','Work queue: every email with a reference, owner and status'],['mail-dbd369','Control dashboard: completeness and SLA at a glance'],['mail-46559f','Automatic SLA alert for emails not replied within 60 minutes'],['mail-3b2024','Daily control email proving Outlook and the workflow reconcile'],['mail-b7a43d','Reports: volumes, processing time and SLA, exported to Excel'],['mail-e7d491','Settings: rules, SLAs and team managed without code'],['mail-9a7ee8','Case history: full audit trail per email'],['mail-66de41','Team availability for assignment']],
+ 'g-mail':[['mail-eaab55','Work queue: every email with a reference, owner and status'],['mail-dbd369','Control dashboard: completeness and reply times at a glance'],['mail-46559f','Automatic alert for emails not replied within 60 minutes'],['mail-3b2024','Daily control email proving Outlook and the workflow reconcile'],['mail-b7a43d','Reports: volumes, processing time and reply times, exported to Excel'],['mail-e7d491','Settings: rules, reply deadlines and team managed without code'],['mail-9a7ee8','Case history: full record per email'],['mail-66de41','Team availability for assignment']],
  'g-bulk':[['bulk-998b8c','Maker sheet: lines entered, totals must balance'],['bulk-81f383','Checker sheet: independent re-entry, matched line by line'],['bulk-a8d80f','Check result block sent to the second checker'],['bulk-e9f8d3','Possible duplicate transfers stopped for confirmation'],['bulk-9057b4','Line-level validation messages'],['bulk-ad9eec','SWIFT outward bulk upload: maker sheet'],['bulk-9393a9','Upload files created only after the check passes']],
  'g-mc':[['mc-menu','Three-step menu: T140 files, grand totals, CBS report'],['mc-control','Settlement totals by type for debit and credit cards, with zero-check control cells']]
 };
